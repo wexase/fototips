@@ -10,4 +10,4 @@ HTML, CSS e JavaScript (PWA), funções serverless na Vercel e banco de dados Po
 
 Projeto criado com apoio de inteligência artificial.
 
-> **Repositório incompleto:** ainda faltam `api/app.js`, `api/cal.js` e os ícones em `public/`.
+> Os ícones do aplicativo (`public/icon-180.png` e `public/icon-192.png`) ainda não foram adicionados.
